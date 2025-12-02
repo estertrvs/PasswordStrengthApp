@@ -1,0 +1,11 @@
+<resources>
+    <color name="background_light">#F8F8F8</color>
+    <color name="text_dark">#333333</color>
+    <color name="bar_default">#DDDDDD</color>
+    <color name="black">#111122</color>
+
+    <color name="weak">#FF6B6B</color>
+    <color name="medium">#F7B731</color>
+    <color name="strong">#20BF6B</color>
+    <color name="very_strong">#0FB9B1</color>
+</resources>
